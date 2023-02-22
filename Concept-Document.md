@@ -10,7 +10,7 @@ _2.22.2023 / Version 1_
     1. [Sub-Objectives](#31-sub-objectives)
 4. [Premise](#4-premise)
     1. [Game Setting](#41-game-setting)
-    2. [Player's Role](#42-player's-role)
+    2. [Player's Role](#42-players-role)
 
 ***
 
