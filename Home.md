@@ -1,1 +1,1 @@
-Welcome to the Minesweeper-Plus wiki!
+1. [Concept Document](https://github.com/kimariana/Minesweeper-Plus/wiki/Concept-Document) | Version 1
