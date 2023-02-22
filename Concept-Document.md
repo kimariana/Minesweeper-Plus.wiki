@@ -3,14 +3,14 @@ _2.22.2023 / Version 1_
 # CONTENTS
 
 1. [Game Overview](#1-game-overview)
-    1. [High Concept](##1\.1-high-concept)
+    1. [High Concept](#1\.1-high-concept)
 2. [Game Features](#2-game-features)
-    1. [Unique Selling Points](##2\.1-unique-selling-points)
+    1. [Unique Selling Points](#2\.1-unique-selling-points)
 3. [Game Objectives](#3-game-objectives)
-    1. [Sub-Objectives](##3\.1-sub-objectives)
+    1. [Sub-Objectives](#3\.1-sub-objectives)
 4. [Premise](#4-premise)
-    1. [Game Setting](##4\.1-game-setting)
-    2. [Player's Role](##4\.2-player's-role)
+    1. [Game Setting](#4\.1-game-setting)
+    2. [Player's Role](#4\.2-player's-role)
 
 ***
 
